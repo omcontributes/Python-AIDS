@@ -1,2 +1,2 @@
-print(__name__)
+print("Jay Ganesh")
 
