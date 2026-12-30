@@ -18,7 +18,7 @@ def SumOdd(No):
         
 
 def main():
-     start_time = time.perf_counter()              # start time measure krte
+     start_time = time.perf_counter()              
      
      SumEven(900000000)
      SumOdd(900000000)
